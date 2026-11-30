@@ -26,7 +26,7 @@ release gates, and test clusters that CI creates and throws away on every push.
 
 | Project | What it shows |
 | --- | --- |
-| [**sentinel-sre-platform**](https://github.com/pushkarchoudhari/sentinel-sre-platform) | Kubernetes platform for a payment API. Prometheus SLO burn-rate alerts unit-tested with promtool, Grafana dashboards as code, runbooks. CI spins up a 3-node kind cluster per push and blocks releases that breach SLOs under k6 load or carry HIGH/CRITICAL CVEs. *In progress: remediation agent; AWS EKS, Azure AKS and Oracle Cloud with Terraform.* |
+| [**sentinel-sre-platform**](https://github.com/pushkarchoudhari/sentinel-sre-platform) | Kubernetes platform for a payment API. Prometheus SLO burn-rate alerts unit-tested with promtool, Grafana dashboards as code, runbooks. CI spins up a 3-node kind cluster per push and blocks releases that breach SLOs under k6 load or carry HIGH/CRITICAL CVEs. |
 | [**end-to-end-cicd-pipeline**](https://github.com/pushkarchoudhari/end-to-end-cicd-pipeline) | GitHub Actions pipeline: Semgrep, npm audit and Trivy gates, Cosign-signed images on GHCR, Helm deploy with atomic rollback to an ephemeral kind cluster plus smoke tests. ArgoCD dev/staging/prod promotion designed behind a flag. |
 | [**azure-vm-automation**](https://github.com/pushkarchoudhari/azure-vm-automation) | Modular Terraform (network, security, compute) for an Azure VM stack. CI runs fmt, validate, tflint and a Trivy IaC scan on every push; plan/apply are manual and approval-gated. |
 | [**ai-security-api**](https://github.com/pushkarchoudhari/ai-security-api) | FastAPI service in front of an LLM with RBAC, rate limiting and audit logging |
