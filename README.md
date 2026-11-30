@@ -1,7 +1,7 @@
 <h1 align="center">Pushkar Choudhari</h1>
 
 <p align="center">
-  <b>DevOps / Site Reliability Engineer @ LTIMindtree · Bengaluru, India</b><br/>
+  <b>Cloud Engineer @ LTIMindtree · DevOps / SRE · Bengaluru, India</b><br/>
   Kubernetes · Terraform · Azure · Prometheus · CI/CD · AZ-400 · AZ-104
 </p>
 
